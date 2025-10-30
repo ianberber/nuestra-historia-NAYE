@@ -1,0 +1,77 @@
+<html>
+<head>
+  <title>Nuestra Historia</title>
+  <link rel="stylesheet" href="naye.css">
+</head>
+<body>
+
+  <header>
+    <h1>Nuestra Historia - Nayeli y Arturo</h1>
+  </header>
+
+  <nav>
+    <button onclick="mostrarContenido('historia')">Nuestra historia</button>
+    <button onclick="mostrarContenido('album')">Álbum</button>
+  </nav>
+
+  <main>
+  
+    <div id="historia" class="content active">
+      <h2>💫 Nuestra historia 💫</h2>
+      <p>
+        Nuestra historia no comenzó sabiendo que un día uno de los dos tendría que seguir solo. 
+        Comenzó con risas, con confianza, con esa conexión que solo se da una vez en la vida. 
+        Él era Ángel Arturo o como me gustaba decirle mi sangano y yo soy Nayeli o como a él le gustaba decirme 
+        "enana, pulga y solecito", dos mejores amigos que compartieron más que momentos, compartieron el alma.
+      </p>
+      <p>
+        Todo empezó un día cualquiera con un mensaje de un chico muy random, nunca me imaginé que conocería 
+        a una persona que marcaría mi vida para siempre. Ángel Arturo llegó con su forma tan única de ser, 
+        y desde entonces nada volvió a ser igual. Éramos solo dos amigos, pero juntos hacíamos que el mundo se sintiera más bonito.
+      </p>
+      <p>
+        Sinceramente aún no logro procesar que ya no estás a mi lado... 
+        A veces miro al cielo y me pregunto por qué la vida decidió separarnos tan pronto. 
+        Hay días en los que todo me recuerda a ti, y otros en los que me cuesta aceptar tu ausencia. 
+        Pero incluso en medio del dolor, sé que sigues conmigo de una forma distinta, invisible pero real. 
+      </p>
+      <p>
+        Gracias, Ángel Arturo, por haberme amado tan bonito, por haber sido mi mejor amigo y por dejarme 
+        el corazón lleno de momentos que jamás se borrarán.  
+        Porque las almas que se quieren de verdad nunca se separan… solo aprenden a encontrarse de otra forma.  
+        <br><br>
+        <b>Te llevo conmigo siempre, con mucho amor tu solecito ❤️‍🩹🕊️</b>
+<br>
+        <center><img src="nj4.jpg" alt="Foto 1" width="400">
+      </p>
+    </div>
+
+  
+    <div id="album" class="content">
+      <h2>💜 Álbum 💜</h2>
+      <p>Algunas de nuestras fotos más especiales, guardadas con el corazón.</p>
+      <div class="galeria">
+        <!-- Aquí colocarás tus imágenes -->
+        <div class="corazon">
+          <img src="nj1.jpg" alt="Foto 1">
+        </div>
+        <div class="corazon">
+          <img src="nj3.jpg" alt="Foto 2">
+        </div>
+        <div class="corazon">
+          <img src="nj2.jpg" alt="Foto 3">
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    function mostrarContenido(id) {
+      const contenidos = document.querySelectorAll('.content');
+      contenidos.forEach(c => c.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
